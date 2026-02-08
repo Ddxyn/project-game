@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 176b0ded4821c9341a3cf5701c1deec0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2538218145284059186
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_0
+  - first:
+      213: -4683330426859515877
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_1
+  - first:
+      213: 1361044713620290498
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_2
+  - first:
+      213: -2823795583984610042
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_3
+  - first:
+      213: 6648244826325539750
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_4
+  - first:
+      213: -4047906766238262302
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_5
+  - first:
+      213: 373983535705761361
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_6
+  - first:
+      213: 4544154699702163292
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_7
+  - first:
+      213: 6575921984774902831
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_8
+  - first:
+      213: -8800718548163661920
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_9
+  - first:
+      213: -2055739877181002515
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_10
+  - first:
+      213: -8036636789704793531
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_11
+  - first:
+      213: -7778713519913310594
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_12
+  - first:
+      213: -5157547916103591670
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_13
+  - first:
+      213: 1114561436992544015
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_14
+  - first:
+      213: -7841451425373828760
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_15
+  - first:
+      213: 7010094024738802978
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_16
+  - first:
+      213: 29644220942772829
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_17
+  - first:
+      213: -8553804640916051409
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_18
+  - first:
+      213: 4151423401453885557
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_19
+  - first:
+      213: 8326613822622946124
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_20
+  - first:
+      213: -3462048933366056038
+    second: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 354
+        width: 74
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2307b1084ff893320800000000000000
+      internalID: 2538218145284059186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 355
+        width: 75
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1092454ac7710fb0800000000000000
+      internalID: -4683330426859515877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 354
+        width: 75
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbb2c6b4f663e210800000000000000
+      internalID: 1361044713620290498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 356
+        width: 74
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605d742a0ecdfc8d0800000000000000
+      internalID: -2823795583984610042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 269
+        width: 80
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab56f4127f434c50800000000000000
+      internalID: 6648244826325539750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 270
+        width: 77
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ebd77a2e32f2d7c0800000000000000
+      internalID: -4047906766238262302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 174
+        width: 78
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15626955b08a03500800000000000000
+      internalID: 373983535705761361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 174
+        width: 66
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c575b289f94101f30800000000000000
+      internalID: 4544154699702163292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 177
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f249035543e524b50800000000000000
+      internalID: 6575921984774902831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 179
+        width: 74
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af6380db119dd580800000000000000
+      internalID: -8800718548163661920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 174
+        width: 6
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec6506397b8873e0800000000000000
+      internalID: -2055739877181002515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 179
+        width: 80
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5426fc07b61287090800000000000000
+      internalID: -8036636789704793531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 174
+        width: 67
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76e90c54457c0490800000000000000
+      internalID: -7778713519913310594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 171
+        width: 8
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09d6940f75bc68b0800000000000000
+      internalID: -5157547916103591670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 177
+        width: 72
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d1a44c8b7b77f00800000000000000
+      internalID: 1114561436992544015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 97
+        width: 74
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869cc1379719d2390800000000000000
+      internalID: -7841451425373828760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 95
+        width: 85
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d05aadf5bd84160800000000000000
+      internalID: 7010094024738802978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 8
+        width: 85
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5aefea0341596000800000000000000
+      internalID: 29644220942772829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 0
+        width: 7
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a6c14cff7ca4980800000000000000
+      internalID: -8553804640916051409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 9
+        width: 66
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57817e3a691dc9930800000000000000
+      internalID: 4151423401453885557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 0
+        width: 10
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c435c47c7231e8370800000000000000
+      internalID: 8326613822622946124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 5
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b32bb76d454ffc0800000000000000
+      internalID: -3462048933366056038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_0: 2538218145284059186
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_1: -4683330426859515877
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_10: -2055739877181002515
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_11: -8036636789704793531
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_12: -7778713519913310594
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_13: -5157547916103591670
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_14: 1114561436992544015
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_15: -7841451425373828760
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_16: 7010094024738802978
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_17: 29644220942772829
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_18: -8553804640916051409
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_19: 4151423401453885557
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_2: 1361044713620290498
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_20: 8326613822622946124
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_21: -3462048933366056038
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_3: -2823795583984610042
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_4: 6648244826325539750
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_5: -4047906766238262302
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_6: 373983535705761361
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_7: 4544154699702163292
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_8: 6575921984774902831
+      PC___Computer_-_Hollow_Knight_-_Enemies_-_Tiktik-removebg-preview_9: -8800718548163661920
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
